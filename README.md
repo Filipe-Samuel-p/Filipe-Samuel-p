@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,c,html,css,postgresql,mysql,mongodb,docker,apple" />
+    <img src="https://skillicons.dev/icons?i=golang,java,python,c,terraform,gcp,aws,docker,kubernetes,postgresql,mongodb,apple" />
   </a>
 </p>
 
