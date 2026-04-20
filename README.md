@@ -1,7 +1,7 @@
 
 ## Bachelor's in Computer Science  
 - Bachelor's degree in Computer Science from Universidade Estadual do Norte Fluminense (UENF)
-- Currently a software development intern at [Globo](https://www.globo.com/)
+- Currently a Plataform Software Engineer at [Globo](https://www.globo.com/)
   
 ## Contact  
 <section>  
