@@ -23,9 +23,6 @@
 - Back-end developer and manager at SoulCode, responsible for leading development teams in creating scalable software.   
 - Former Director of Strategy and Projects at ENACTUS, leading social entrepreneurship initiatives to improve communities.  
 
-<div align="center">  
-    <img src=".\assents\coffee-lover-hot-coffee.gif" alt="Little Coffee" width="150px"/>  
-</div>  
 
 
 
